@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<!--
+    25I-2165
+    Huzaifa Mujahid Wazir
+-->
+
+<html lang="en">
+
+<style>
+
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records</title>
+</head>
+
+<body>
+
+    <table style="border:2px solid black" align="center" cellpadding="5" cellspacing="5">
+        <header>
+            <center>Student Information Table</center>
+        </header>
+        <tr style="border:2px solid black">
+            <th style="border:2px solid black; background-color:lightgreen; text-align: center">Column Name</th>
+            <th style="border:2px solid black; background-color:lightgreen; text-align: center" colspan="5">Description
+            </th>
+        </tr>
+
+        <tr style="border:2px solid black">
+            <td style="border:2px solid black; font-weight:bold">Student ID</td>
+            <td style="border:2px solid black; text-align: center">25I-2165</td>
+            <td style="border:2px solid black; text-align: center">25I-2166</td>
+            <td style="border:2px solid black; text-align: center">25I-2167</td>
+            <td style="border:2px solid black; text-align: center">25I-2168</td>
+            <td style="border:2px solid black; text-align: center">25I-2169</td>
+        </tr>
+        <tr style="border:2px solid black">
+            <td style="border:2px solid black; font-weight:bold">Name</td>
+            <td style="border:2px solid black; text-align: center">Huzaifa Mujahid Wazir</td>
+            <td style="border:2px solid black; text-align: center">Muhammad Saad</td>
+            <td style="border:2px solid black; text-align: center">Muhammad Ali</td>
+            <td style="border:2px solid black; text-align: center">Muhammad Husnain</td>
+            <td style="border:2px solid black; text-align: center">Muhammad Abdullah</td>
+        </tr>
+        <tr style="border:2px solid black">
+            <td style="border:2px solid black; font-weight:bold">Age</td>
+            <td style="border:2px solid black; text-align: center">18</td>
+            <td style="border:2px solid black; text-align: center">18</td>
+            <td style="border:2px solid black; text-align: center">18</td>
+            <td style="border:2px solid black; text-align: center">18</td>
+            <td style="border:2px solid black; text-align: center">18</td>
+        </tr>
+        <tr style="border:2px solid black">
+            <td style="border:2px solid black; font-weight:bold">Gender</td>
+            <td style="border:2px solid black; text-align: center">Male</td>
+            <td style="border:2px solid black; text-align: center">Male</td>
+            <td style="border:2px solid black; text-align: center">Male</td>
+            <td style="border:2px solid black; text-align: center">Male</td>
+            <td style="border:2px solid black; text-align: center">Male</td>
+        </tr>
+        <tr style="border:2px solid black">
+            <td style="border:2px solid black; font-weight:bold">Marks</td>
+            <td style="border:2px solid black; text-align: center">200/200</td>
+            <td style="border:2px solid black; text-align: center">190/200</td>
+            <td style="border:2px solid black; text-align: center">180/200</td>
+            <td style="border:2px solid black; text-align: center">170/200</td>
+            <td style="border:2px solid black; text-align: center">160/200</td>
+        </tr>
+        <tr style="border:2px solid black">
+            <td style="border:2px solid black; font-weight:bold">City</td>
+            <td style="border:2px solid black; text-align: center">Rawalpindi</td>
+            <td style="border:2px solid black; text-align: center">Faislabad</td>
+            <td style="border:2px solid black; text-align: center">Islamabad</td>
+            <td style="border:2px solid black; text-align: center">Gujranwala</td>
+            <td style="border:2px solid black; text-align: center">Lahore</td>
+        </tr>
+    </table>
+
+    <p align="center">
+        <button
+            style="background-color: red; border: none; color: white; padding: 15px 32px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; cursor: pointer; border-radius: 8px"
+            onclick="showStudentInfo()">
+            Show Student Info
+        </button>
+        <button
+            style="background-color: red; border: none; color: white; padding: 15px 32px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; cursor: pointer; border-radius: 8px"
+            onclick="showLabInfo()">
+            Show Lab Info
+        </button>
+        <button
+            style="background-color: red; border: none; color: white; padding: 15px 32px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; cursor: pointer; border-radius: 8px"
+            onclick="showName()">
+            Show Name
+        </button>
+    </p>
+
+    <script>
+        function showStudentInfo() {
+            console.log("Displaying student information...");
+            window.alert("This webpage displays student records in an HTML table.");
+        }
+
+        function showLabInfo() {
+            console.log("Displaying lab information...");
+            window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+        }
+
+        function showName() {
+            console.log("Displaying name...");
+            window.alert("Hi! Huzaifa Mujahid Wazir.");
+        }
+    </script>
+</body>
+
+</html>
